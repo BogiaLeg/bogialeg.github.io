@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bogialeg.github.io/sitemap.xml
